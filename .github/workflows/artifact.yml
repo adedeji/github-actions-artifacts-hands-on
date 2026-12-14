@@ -30,6 +30,4 @@ jobs:
         path: ./artifacts
 
     - name: Display content of the text file
-      run: |
-        mkdir artifact
-        cat ./artifact/hello.txt
+      run: cat ./artifacts/hello.txt
